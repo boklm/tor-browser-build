@@ -3,6 +3,6 @@
   "description": "Terser JavaScript minifier for Mozilla builds",
   "private": true,
   "dependencies": {
-    "terser": "5.44.0"
+    "terser": "5.51.3"
   }
 }
